@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cmdpanel",
+  "version": "${version}",
+  "name": "Панель команд",
+  "description": "Внутриигровая панель команд на русском языке (в том числе в дореформенной орфографии).",
+  "authors": ["cmdpanel"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.cmdpanel.CmdPanelClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
